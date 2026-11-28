@@ -21,7 +21,7 @@ Consider: What patterns did you observe in the SMAP data? How might those patter
 
 **Your response (75–100 words):**
 
-> _Replace this text with your answer._
+> In Task A, I examined 500 SMAP observations across 25 telemetry channels and found that only 4.8% were classified as anomalies. I also noticed that normal and abnormal readings sometimes overlapped, making it difficult to identify anomalies using a single channel. In Task B, I learned how statistical summaries and visualizations help identify patterns and distributions. These experiences relate to tactical sensor streams because an autoencoder must learn normal patterns across multiple channels to detect unusual behavior without incorrectly classifying normal variations as anomalies. 
 
 ---
 
@@ -33,7 +33,7 @@ Be honest. There are no wrong answers — this helps us plan the onboarding sche
 
 **Your response (75–100 words):**
 
-> _Replace this text with your answer._
+> My biggest knowledge gap is my experience with Python programming, particularly understanding syntax, debugging errors, and translating R code into Python. I also need to strengthen my understanding of statistical concepts and machine learning, especially how autoencoders work. During Task B, I found the pandas groupby function useful for organizing and analyzing data. My plan is to improve through regular Python practice, reviewing statistical concepts, studying machine learning fundamentals, and working with real datasets. I am willing to learn and develop the skills necessary to contribute to the research group.
 
 ---
 
